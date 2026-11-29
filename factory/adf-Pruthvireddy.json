@@ -1,0 +1,16 @@
+{
+	"name": "adf-Pruthvireddy",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6545ea10-4589-4d46-8bc2-ccddc677d424",
+		"tenantId": "c500af44-e52b-4b18-8a5e-426e2fffd276"
+	}
+}
